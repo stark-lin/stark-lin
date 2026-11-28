@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-時雨雨<br>
-間無くし降れば<br>
-槙葉も<br>
-爭兼ねて<br>
-色付きにけり
+槙屋に<br>
+時雨音の<br>
+變る哉<br>
+紅葉や深く<br>
+散積るらむ
 
-柿本人麿　柿本人麻呂
+入道左大臣　藤原實房
 
-*when chilly winter*<br>
-*rains fall unceasingly then*<br>
-*even evergreen*<br>
-*needles are unable to*<br>
-*resist change and take on new hues*
+*on my roof made of*<br>
+*cedar shingles the sound of*<br>
+*the freezing rain has*<br>
+*changed can the brilliant leaves have*<br>
+*fallen and piled up so deeply*
 
-2026-11-28 ｜ 昭和一百零一年十一月二十八日 ｜ [小雪] 朔風払葉
+2026-11-29 ｜ 昭和一百零一年十一月二十九日 ｜ [小雪] 朔風払葉
 
 </div>
 <!-- WAKA:END -->
