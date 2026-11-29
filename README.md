@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-槙屋に<br>
-時雨音の<br>
-變る哉<br>
-紅葉や深く<br>
-散積るらむ
+吹拂ふ<br>
+嵐後の<br>
+高嶺より<br>
+木葉曇らで<br>
+月や出らむ
 
-入道左大臣　藤原實房
+宜秋門院丹後
 
-*on my roof made of*<br>
-*cedar shingles the sound of*<br>
-*the freezing rain has*<br>
-*changed can the brilliant leaves have*<br>
-*fallen and piled up so deeply*
+*once the storm has passed*<br>
+*sweeping all away before*<br>
+*it will the bright moon*<br>
+*emerge from behind the tall*<br>
+*peak unclouded by the leaves*
 
-2026-11-29 ｜ 昭和一百零一年十一月二十九日 ｜ [小雪] 朔風払葉
+2026-11-30 ｜ 昭和一百零一年十一月三十日 ｜ [小雪] 朔風払葉
 
 </div>
 <!-- WAKA:END -->
