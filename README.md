@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-我門の<br>
-苅田寢屋に<br>
-伏す鴫の<br>
-床露為る<br>
-冬夜月
+風寒み<br>
+木葉晴行く<br>
+夜夜に<br>
+殘る隈無き<br>
+庭月影
 
-殷富門院大輔
+式子內親王
 
-*before my gate lie*<br>
-*newly reaped fields now clearly*<br>
-*visible there are*<br>
-*the grassy nests where snipe rest*<br>
-*under the winter nightʼs moon*
+*biting are the winds*<br>
+*that clear leaves from the thinning*<br>
+*branches night after*<br>
+*night until no dark corner*<br>
+*remains in my moonlit garden*
 
-2026-12-01 ｜ 昭和一百零一年十二月一日 ｜ [小雪] 朔風払葉
+2026-12-02 ｜ 昭和一百零一年十二月二日 ｜ [小雪] 橘始黄
 
 </div>
 <!-- WAKA:END -->
