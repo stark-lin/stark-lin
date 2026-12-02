@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-風寒み<br>
-木葉晴行く<br>
-夜夜に<br>
-殘る隈無き<br>
-庭月影
+影留めし<br>
+露宿を<br>
+思出て<br>
+霜に跡訪ふ<br>
+淺茅生月
 
-式子內親王
+藤原雅經
 
-*biting are the winds*<br>
-*that clear leaves from the thinning*<br>
-*branches night after*<br>
-*night until no dark corner*<br>
-*remains in my moonlit garden*
+*recalling once more*<br>
+*its shelter in the dew drops*<br>
+*that held its bright light*<br>
+*the moon of the grassy fields*<br>
+*seeks its traces in the frost*
 
-2026-12-02 ｜ 昭和一百零一年十二月二日 ｜ [小雪] 橘始黄
+2026-12-03 ｜ 昭和一百零一年十二月三日 ｜ [小雪] 橘始黄
 
 </div>
 <!-- WAKA:END -->
