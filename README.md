@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-影留めし<br>
-露宿を<br>
-思出て<br>
-霜に跡訪ふ<br>
-淺茅生月
+冴侘びて<br>
+寒る枕に<br>
+影見れば<br>
+霜深き夜の<br>
+有明月
 
-藤原雅經
+皇太后宮大夫藤原俊成女
 
-*recalling once more*<br>
-*its shelter in the dew drops*<br>
-*that held its bright light*<br>
-*the moon of the grassy fields*<br>
-*seeks its traces in the frost*
+*shivering with cold*<br>
+*I waken to brilliant light*<br>
+*on my pillow deep*<br>
+*in the night when the film of*<br>
+*frost lies deep moon at daybreak*
 
-2026-12-03 ｜ 昭和一百零一年十二月三日 ｜ [小雪] 橘始黄
+2026-12-04 ｜ 昭和一百零一年十二月四日 ｜ [小雪] 橘始黄
 
 </div>
 <!-- WAKA:END -->
