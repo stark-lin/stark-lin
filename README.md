@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-秋色を<br>
-拂果てや<br>
-久方の<br>
-月桂に<br>
-木枯風
+定無く<br>
+時雨るる空の<br>
+叢雲に<br>
+幾度同じ<br>
+月を待つらむ
 
-藤原雅經
+源泰光
 
-*sweeping away all*<br>
-*traces of autumn colors*<br>
-*from the katsura*<br>
-*on the broad moon in the sky*<br>
-*howling winds of winter storms*
+*intermittent*<br>
+*showers fall from a sky where*<br>
+*cloud clusters gather—*<br>
+*how many more times must I*<br>
+*await this same brilliant moon*
 
-2026-12-06 ｜ 昭和一百零一年十二月六日 ｜ [小雪] 橘始黄
+2026-12-07 ｜ 昭和一百零一年十二月七日 ｜ [大雪] 閉塞成冬
 
 </div>
 <!-- WAKA:END -->
