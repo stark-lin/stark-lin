@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-定無く<br>
-時雨るる空の<br>
-叢雲に<br>
-幾度同じ<br>
-月を待つらむ
+君來ずは<br>
+一人や寢なむ<br>
+笹葉の<br>
+御山も戰に<br>
+騷ぐ霜夜を
 
-源泰光
+藤原清輔朝臣
 
-*intermittent*<br>
-*showers fall from a sky where*<br>
-*cloud clusters gather—*<br>
-*how many more times must I*<br>
-*await this same brilliant moon*
+*if you my love do*<br>
+*not come should I sleep alone*<br>
+*on a frosty night*<br>
+*when even the mountains stir*<br>
+*with the rustling bamboo grass*
 
-2026-12-07 ｜ 昭和一百零一年十二月七日 ｜ [大雪] 閉塞成冬
+2026-12-08 ｜ 昭和一百零一年十二月八日 ｜ [大雪] 閉塞成冬
 
 </div>
 <!-- WAKA:END -->
