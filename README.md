@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-君來ずは<br>
-一人や寢なむ<br>
-笹葉の<br>
-御山も戰に<br>
-騷ぐ霜夜を
+眺めつつ<br>
+幾度袖に<br>
+曇るらむ<br>
+時雨に更くる<br>
+有明月
 
-藤原清輔朝臣
+藤原家隆朝臣
 
-*if you my love do*<br>
-*not come should I sleep alone*<br>
-*on a frosty night*<br>
-*when even the mountains stir*<br>
-*with the rustling bamboo grass*
+*how many times as*<br>
+*I sit in reverie will*<br>
+*it cloud over on*<br>
+*my sleeves nights passed in wintry rains*<br>
+*that dim the moon at daybreak*
 
-2026-12-08 ｜ 昭和一百零一年十二月八日 ｜ [大雪] 閉塞成冬
+2026-12-09 ｜ 昭和一百零一年十二月九日 ｜ [大雪] 閉塞成冬
 
 </div>
 <!-- WAKA:END -->
