@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-眺めつつ<br>
-幾度袖に<br>
-曇るらむ<br>
-時雨に更くる<br>
-有明月
+絕絕に<br>
+里分く月の<br>
+光哉<br>
+時雨を送る<br>
+夜半叢雲
 
-藤原家隆朝臣
+寂蓮法師　藤原定長
 
-*how many times as*<br>
-*I sit in reverie will*<br>
-*it cloud over on*<br>
-*my sleeves nights passed in wintry rains*<br>
-*that dim the moon at daybreak*
+*intermittent light*<br>
+*the moon sheds its brilliance on*<br>
+*chosen villages—*<br>
+*the cloud-clusters at midnight*<br>
+*escort the cold wintry rains*
 
-2026-12-09 ｜ 昭和一百零一年十二月九日 ｜ [大雪] 閉塞成冬
+2026-12-10 ｜ 昭和一百零一年十二月十日 ｜ [大雪] 閉塞成冬
 
 </div>
 <!-- WAKA:END -->
