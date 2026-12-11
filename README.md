@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-絕絕に<br>
-里分く月の<br>
-光哉<br>
-時雨を送る<br>
-夜半叢雲
+夏苅の<br>
+荻古枝は<br>
+枯にけり<br>
+群居し鳥は<br>
+空にや有るらむ
 
-寂蓮法師　藤原定長
+源重之
 
-*intermittent light*<br>
-*the moon sheds its brilliance on*<br>
-*chosen villages—*<br>
-*the cloud-clusters at midnight*<br>
-*escort the cold wintry rains*
+*dry stalks of reeds*<br>
+*reaped in summer long ago*<br>
+*now stand withered what*<br>
+*then of the birds that gathered*<br>
+*there do they now fill the skies*
 
-2026-12-10 ｜ 昭和一百零一年十二月十日 ｜ [大雪] 閉塞成冬
+2026-12-11 ｜ 昭和一百零一年十二月十一日 ｜ [大雪] 閉塞成冬
 
 </div>
 <!-- WAKA:END -->
