@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-夏苅の<br>
-荻古枝は<br>
-枯にけり<br>
-群居し鳥は<br>
-空にや有るらむ
+時雨つつ<br>
+枯行く野邊の<br>
+花為れば<br>
+霜籬に<br>
+匂ふ色哉
 
-源重之
+延喜御歌　醍醐帝
 
-*dry stalks of reeds*<br>
-*reaped in summer long ago*<br>
-*now stand withered what*<br>
-*then of the birds that gathered*<br>
-*there do they now fill the skies*
+*steady drizzle falls—*<br>
+*in the withering fields these*<br>
+*flowers will all fade*<br>
+*yet how lovely their colors*<br>
+*against the frosty brushwood fence*
 
-2026-12-11 ｜ 昭和一百零一年十二月十一日 ｜ [大雪] 閉塞成冬
+2026-12-12 ｜ 昭和一百零一年十二月十二日 ｜ [大雪] 熊蟄穴
 
 </div>
 <!-- WAKA:END -->
