@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-冬深く<br>
-成りにけらしな<br>
-難波江の<br>
-青葉混らぬ<br>
-蘆群立
+影さへに<br>
+今はと菊の<br>
+移ふは<br>
+浪底にも<br>
+霜や置くらむ
 
-大納言　藤原成通
+坂上是則
 
-*inexorably*<br>
-*the world fades into winter*<br>
-*at Naniwa Bay*<br>
-*no verdant leaf is mingled*<br>
-*with the scattered stands of reeds*
+*even reflections*<br>
+*now fade to the color of*<br>
+*approaching ruin*<br>
+*for it seems there too beneath*<br>
+*the waves the frost must settle*
 
-2026-12-13 ｜ 昭和一百零一年十二月十三日 ｜ [大雪] 熊蟄穴
+2026-12-14 ｜ 昭和一百零一年十二月十四日 ｜ [大雪] 熊蟄穴
 
 </div>
 <!-- WAKA:END -->
