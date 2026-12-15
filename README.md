@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-影さへに<br>
-今はと菊の<br>
-移ふは<br>
-浪底にも<br>
-霜や置くらむ
+寂しさに<br>
+耐へたる人の<br>
+又も有れな<br>
+庵並べむ<br>
+冬山里
 
-坂上是則
+西行法師　佐藤義清
 
-*even reflections*<br>
-*now fade to the color of*<br>
-*approaching ruin*<br>
-*for it seems there too beneath*<br>
-*the waves the frost must settle*
+*if only there were*<br>
+*another person who could*<br>
+*bear such loneliness*<br>
+*we’d build our huts side by side*<br>
+*mountain village in winter*
 
-2026-12-14 ｜ 昭和一百零一年十二月十四日 ｜ [大雪] 熊蟄穴
+2026-12-15 ｜ 昭和一百零一年十二月十五日 ｜ [大雪] 熊蟄穴
 
 </div>
 <!-- WAKA:END -->
