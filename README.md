@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-寂しさに<br>
-耐へたる人の<br>
-又も有れな<br>
-庵並べむ<br>
-冬山里
+野邊見れば<br>
+尾花許の<br>
+思草<br>
+枯行く冬に<br>
+成\りぞしにける
 
-西行法師　佐藤義清
+和泉式部
 
-*if only there were*<br>
-*another person who could*<br>
-*bear such loneliness*<br>
-*we’d build our huts side by side*<br>
-*mountain village in winter*
+*gazing at the fields—*<br>
+*at the base of flowering*<br>
+*plume grasses pensive*<br>
+*plants twine now is the time of*<br>
+*parting of withering winter*
 
-2026-12-15 ｜ 昭和一百零一年十二月十五日 ｜ [大雪] 熊蟄穴
+2026-12-16 ｜ 昭和一百零一年十二月十六日 ｜ [大雪] 熊蟄穴
 
 </div>
 <!-- WAKA:END -->
