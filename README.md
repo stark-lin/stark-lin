@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-野邊見れば<br>
-尾花許の<br>
-思草<br>
-枯行く冬に<br>
-成\りぞしにける
+且凍り<br>
+且は碎くる<br>
+山川の<br>
+岩間に咽ぶ<br>
+曉聲
 
-和泉式部
+皇太后宮大夫　藤原俊成
 
-*gazing at the fields—*<br>
-*at the base of flowering*<br>
-*plume grasses pensive*<br>
-*plants twine now is the time of*<br>
-*parting of withering winter*
+*here freezing over*<br>
+*there breaking through unrestrained*<br>
+*the voice of the pent*<br>
+*mountain stream captured between*<br>
+*boulders at the break of day*
 
-2026-12-16 ｜ 昭和一百零一年十二月十六日 ｜ [大雪] 熊蟄穴
+2026-12-17 ｜ 昭和一百零一年十二月十七日 ｜ [大雪] 鱖魚群
 
 </div>
 <!-- WAKA:END -->
