@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-且凍り<br>
-且は碎くる<br>
-山川の<br>
-岩間に咽ぶ<br>
-曉聲
+草上に<br>
+幾許玉居し<br>
+白露を<br>
+下葉霜と<br>
+結ぶ冬哉
 
-皇太后宮大夫　藤原俊成
+曾禰好忠
 
-*here freezing over*<br>
-*there breaking through unrestrained*<br>
-*the voice of the pent*<br>
-*mountain stream captured between*<br>
-*boulders at the break of day*
+*white jewels scattered*<br>
+*thickly over the tips of*<br>
+*the grasses dewdrops*<br>
+*cast a film of frost across*<br>
+*the lower leaves in winter*
 
-2026-12-17 ｜ 昭和一百零一年十二月十七日 ｜ [大雪] 鱖魚群
+2026-12-18 ｜ 昭和一百零一年十二月十八日 ｜ [大雪] 鱖魚群
 
 </div>
 <!-- WAKA:END -->
