@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-冬夜の<br>
-長きを送る<br>
-袖濡れぬ<br>
-曉方の<br>
-四方嵐に
+鵲の<br>
+渡せる橋に<br>
+置霜の<br>
+白きを見れば<br>
+夜ぞ更けにける
 
-太上天皇　後鳥羽帝
+中納言　大伴家持
 
-*as I lie awake*<br>
-*the long cold winter night my*<br>
-*sleeves are soaked through at*<br>
-*the first glimmer of dawn storms*<br>
-*of the four directions rage*
+*seeing the white glaze*<br>
+*of shimmering frost scattered*<br>
+*across the bridge built*<br>
+*by magpies linked wing to wing*<br>
+*I know the night has deepened*
 
-2026-12-19 ｜ 昭和一百零一年十二月十九日 ｜ [大雪] 鱖魚群
+2026-12-20 ｜ 昭和一百零一年十二月二十日 ｜ [大雪] 鱖魚群
 
 </div>
 <!-- WAKA:END -->
