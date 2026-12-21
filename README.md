@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-小夜更けて<br>
-聲さへ寒き<br>
-葦鶴は<br>
-幾重霜か<br>
-置增さるらむ
+白浪に<br>
+羽搏交し<br>
+濱千鳥<br>
+悲しき聲は<br>
+夜一聲
 
-藤原道信朝臣
+源重之
 
-*as the fair night grows*<br>
-*late even the cries of cranes*<br>
-*in the reeds are cold—*<br>
-*how many more layers of*<br>
-*shimmering frost must settle*
+*flying wing in wing*<br>
+*as they go skimming over*<br>
+*white waves plovers of*<br>
+*the beach one mournful voice rings*<br>
+*out a lone cry of the night*
 
-2026-12-21 ｜ 昭和一百零一年十二月二十一日 ｜ [大雪] 鱖魚群
+2026-12-22 ｜ 昭和一百零一年十二月二十二日 ｜ [冬至] 乃東生
 
 </div>
 <!-- WAKA:END -->
