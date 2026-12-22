@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-白浪に<br>
-羽搏交し<br>
-濱千鳥<br>
-悲しき聲は<br>
-夜一聲
+消返り<br>
+岩間に迷ふ<br>
+水泡の<br>
+暫宿借る<br>
+薄冰哉
 
-源重之
+攝政太政大臣　藤原良經
 
-*flying wing in wing*<br>
-*as they go skimming over*<br>
-*white waves plovers of*<br>
-*the beach one mournful voice rings*<br>
-*out a lone cry of the night*
+*so soon to vanish*<br>
+*foam floating on the waters*<br>
+*that wander among*<br>
+*the boulders finds a fleeting*<br>
+*resting place on the frail ice*
 
-2026-12-22 ｜ 昭和一百零一年十二月二十二日 ｜ [冬至] 乃東生
+2026-12-23 ｜ 昭和一百零一年十二月二十三日 ｜ [冬至] 乃東生
 
 </div>
 <!-- WAKA:END -->
