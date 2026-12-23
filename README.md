@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-消返り<br>
-岩間に迷ふ<br>
-水泡の<br>
-暫宿借る<br>
-薄冰哉
+水上や<br>
+絕絕凍る<br>
+岩間より<br>
+清瀧川に<br>
+殘る白浪
 
 攝政太政大臣　藤原良經
 
-*so soon to vanish*<br>
-*foam floating on the waters*<br>
-*that wander among*<br>
-*the boulders finds a fleeting*<br>
-*resting place on the frail ice*
+*have the head waters*<br>
+*frozen in patches here and there*<br>
+*between the boulders*<br>
+*white waves dart even now on*<br>
+*the Kiyotaki River*
 
-2026-12-23 ｜ 昭和一百零一年十二月二十三日 ｜ [冬至] 乃東生
+2026-12-24 ｜ 昭和一百零一年十二月二十四日 ｜ [冬至] 乃東生
 
 </div>
 <!-- WAKA:END -->
