@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-水上や<br>
-絕絕凍る<br>
-岩間より<br>
-清瀧川に<br>
-殘る白浪
+獨見る<br>
+池冰に<br>
+澄月の<br>
+軈袖にも<br>
+映りぬる哉
 
-攝政太政大臣　藤原良經
+皇太后宮大夫　藤原俊成
 
-*have the head waters*<br>
-*frozen in patches here and there*<br>
-*between the boulders*<br>
-*white waves dart even now on*<br>
-*the Kiyotaki River*
+*alone I gazed on*<br>
+*the clear cold moon reflected*<br>
+*in the icy pond*<br>
+*until at last I found its*<br>
+*image on my wet sleeves too*
 
-2026-12-24 ｜ 昭和一百零一年十二月二十四日 ｜ [冬至] 乃東生
+2026-12-25 ｜ 昭和一百零一年十二月二十五日 ｜ [冬至] 乃東生
 
 </div>
 <!-- WAKA:END -->
