@@ -1,21 +1,21 @@
 <!-- WAKA:START -->
 <div align="center">
 
-夕去れば<br>
-潮風越して<br>
-陸奧の<br>
-野田玉川<br>
-千鳥鳴く也
+水鳥の<br>
+鴨浮寢の<br>
+憂ながら<br>
+浪枕に<br>
+幾夜寢ぬらむ
 
-能因法師　橘永愷
+前齋宮河內
 
-*as evening gathers*<br>
-*salt winds blow from offshore in*<br>
-*Michinoku near*<br>
-*the sparking Tama River*<br>
-*of Noda plovers now cry*
+*birds of the water—*<br>
+*ducks struggle to sleep adrift*<br>
+*on constant currents*<br>
+*how many nights have they passed*<br>
+*with the waves as their pillows*
 
-2026-12-26 ｜ 昭和一百零一年十二月二十六日 ｜ [冬至] 乃東生
+2026-12-27 ｜ 昭和一百零一年十二月二十七日 ｜ [冬至] 麋角解
 
 </div>
 <!-- WAKA:END -->
